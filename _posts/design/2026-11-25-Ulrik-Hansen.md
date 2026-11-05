@@ -23,7 +23,7 @@ author: mo
 
 ## [Link to Join Zoom Meeting](https://wias-berlin-de.zoom-x.de/j/66747761513?pwd=nfPUbXHA8aLmyo4qESwbRxTkcF1kSA.1)
 
-__This talk will be broadcast at 13:00 BT / 14:0 CET / 15:00 EET, November 25th, 2026 on Zoom only.__
+__This talk will be broadcast at 13:30 BT / 14:30 CET / 15:30 EET, November 25th, 2026 on Zoom only.__
 
 Meeting-ID: 667 4776 1513
 
