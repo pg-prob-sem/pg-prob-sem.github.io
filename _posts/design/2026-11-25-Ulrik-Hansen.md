@@ -1,9 +1,9 @@
 ---
 layout: page
 subheadline: November 25th, 2026
-title: "TBA"
-teaser: "TBA"
-meta_teaser: "TBA"
+title: "The Zoo of Graphical Representations of the Ising Model."
+teaser: "The Ising model admits a rich variety of graphical representations, revealing deep connections between spin correlations and random graph connectivity. In his talk, Ulrik surveys connections between these representations discovered over the past two decades and explores how they can be used to study the underlying random graph models."
+meta_teaser: "The Ising model admits a rich variety of graphical representations, revealing deep connections between spin correlations and random graph connectivity. In his talk, Ulrik surveys connections between these representations discovered over the past two decades and explores how they can be used to study the underlying random graph models."
 speaker: "Ulrik Hansen"
 uni: "Karlsruhe Institute of Technology"
 breadcrumb: true
@@ -32,7 +32,8 @@ Passcode: 834059
 
 
 ## Abstract
-TBA
+The Ising Model is among the most well-studied models of statistical mechanics. One reason for this is its cornucopia of graphical representations, which allows many different angles of attack on questions pertaining to the Ising model. These are models of random graphs that tie Ising correlations to connectivities in random graphs. A natural question regarding these models of random graphs is then whether they are connected to each other apart from simply representing Ising correlation functions. In this talk, we will survey the landscape of positive answers to this question from the past twenty years and discuss how such internal connections may be used to assist in the study of the graphical representations on their own terms.
+Based on various joint works with Jianping Jiang, Boris Kjær, Frederik Ravn Klausen and Peter Wildemann.
 
 
 ## About Ulrik
